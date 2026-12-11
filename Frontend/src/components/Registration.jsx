@@ -5,18 +5,19 @@ export default function Registration() {
       id="inscription"
       style={{
         padding: '80px 20px',
-        backgroundColor: 'var(--color-light)',
-        color: 'var(--color-dark)'
+        background: 'linear-gradient(135deg, #151515 55%, #003b46 100%)',
+        color: '#f7f7f7'
       }}
     >
       <div
         style={{
           maxWidth: '800px',
           margin: '0 auto',
-          backgroundColor: 'white',
+          backgroundColor: '#151515',
           padding: '30px',
-          borderRadius: 'var(--radius)',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.1)'
+          borderRadius: '12px',
+          border: '1px solid #00d5e8',
+          boxShadow: '0 10px 35px rgba(0, 213, 232, 0.12)'
         }}
       >
         <h2
@@ -24,7 +25,7 @@ export default function Registration() {
             textAlign: 'center',
             fontSize: '2rem',
             marginBottom: '10px',
-            color: 'var(--color-blue)'
+            color: '#00d5e8'
           }}
         >
           Inscription
@@ -34,7 +35,7 @@ export default function Registration() {
           style={{
             textAlign: 'center',
             marginBottom: '30px',
-            color: '#555'
+            color: '#f7f7f7'
           }}
         >
           Rejoignez l'aventure Founders Camp. C'est gratuit !
@@ -52,7 +53,8 @@ export default function Registration() {
             border: 'none',
             display: 'block',
             width: '100%',
-            minHeight: '1200px'
+            minHeight: '1200px',
+            backgroundColor: '#151515'
           }}
         >
           Chargement…
