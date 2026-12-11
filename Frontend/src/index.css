@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@500;700&family=Space+Grotesk:wght@700&display=swap');
+
+:root {
+  /* Couleurs de la charte Founders Camp */
+  --color-dark: #141414;
+  --color-light: #F7F7F7;
+  --color-orange: #FF5001;
+  --color-blue: #1E02C6;
+  --color-purple: #6F00FF;
+  
+  /* Typographie */
+  --font-hero: 'Space Grotesk', sans-serif;
+  --font-titles: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-titles);
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radius);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
