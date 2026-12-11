@@ -22,25 +22,61 @@ export default function Sponsors() {
           flexWrap: 'wrap'
         }}
       >
-        <img
-          src="/imka.png"
-          alt="Logo IMKA"
-          style={{
-            width: '260px',
-            height: '220px',
-            objectFit: 'contain'
-          }}
-        />
+        {/* Partenaire IMKAN */}
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+          <a
+            href="https://imkan.tech/fr/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              color: '#00d5e8',
+              fontSize: '1.2rem',
+              fontWeight: 'bold',
+              marginBottom: '15px',
+              textDecoration: 'none'
+            }}
+          >
+            IMKAN
+          </a>
 
-        <img
-          src="/tigzaa.png"
-          alt="Logo Tigzaa"
-          style={{
-            width: '260px',
-            height: '220px',
-            objectFit: 'contain'
-          }}
-        />
+          <img
+            src="/imka.png"
+            alt="Logo IMKAN"
+            style={{
+              width: '260px',
+              height: '220px',
+              objectFit: 'contain'
+            }}
+          />
+        </div>
+
+        {/* Partenaire TIGZAA */}
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+          <a
+            href="https://tigza.ai/"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              color: '#00d5e8',
+              fontSize: '1.2rem',
+              fontWeight: 'bold',
+              marginBottom: '15px',
+              textDecoration: 'none'
+            }}
+          >
+            TIGZAA
+          </a>
+
+          <img
+            src="/tigzaa.png"
+            alt="Logo Tigzaa"
+            style={{
+              width: '260px',
+              height: '220px',
+              objectFit: 'contain'
+            }}
+          />
+        </div>
       </div>
     </section>
   )
