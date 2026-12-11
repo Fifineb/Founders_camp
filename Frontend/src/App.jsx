@@ -19,7 +19,6 @@ function App() {
 
       <main style={{ flex: 1 }}>
         <Hero />
-        <About />
         <Programme />
         <Sponsors />
         <FAQ />
