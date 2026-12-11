@@ -1,7 +1,6 @@
 
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import About from './components/About'
 import Programme from './components/Programme'
 import Sponsors from './components/Sponsors'
 import FAQ from './components/FAQ'

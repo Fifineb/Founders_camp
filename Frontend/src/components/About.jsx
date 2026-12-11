@@ -3,6 +3,7 @@ export default function About() {
     <section style={{ padding: '80px 20px', maxWidth: '1200px', margin: '0 auto' }}>
       <h2 style={{ textAlign: 'center', fontSize: '2.5rem', marginBottom: '40px' }}>L'essentiel en un coup d'œil</h2>
       
+    
       {/* Cartes Infos */}
       <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap', justifyContent: 'center', marginBottom: '60px' }}>
         <div style={{ backgroundColor: '#1a1a1a', padding: '20px', borderRadius: 'var(--radius)', flex: '1 1 200px', textAlign: 'center', borderTop: '4px solid var(--color-orange)' }}>
