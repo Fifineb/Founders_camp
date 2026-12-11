@@ -35,18 +35,19 @@ export default function Navbar() {
 
       <a href="#inscription" style={{ textDecoration: 'none' }}>
         <button
-          style={{
-            backgroundColor: '#ff5001',
-            color: '#f7f7f7',
-            padding: '10px 24px',
-            border: 'none',
-            borderRadius: '6px',
-            fontWeight: 'bold',
-            cursor: 'pointer'
-          }}
-        >
-          S'inscrire
-        </button>
+  style={{
+    backgroundColor: '#ff5001',
+    color: '#f7f7f7',
+    padding: '18px 35px',
+    fontSize: '1.2rem',
+    border: 'none',
+    borderRadius: '8px',
+    fontWeight: 'bold',
+    cursor: 'pointer'
+  }}
+>
+  S'inscrire
+</button>
       </a>
     </nav>
   )

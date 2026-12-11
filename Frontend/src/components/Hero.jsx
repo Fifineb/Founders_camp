@@ -49,7 +49,7 @@ export default function Hero() {
           style={{
             backgroundColor: '#ff5001',
             color: '#f7f7f7',
-            padding: '16px 40px',
+            padding: '18px 40px',
             fontSize: '1.2rem',
             fontWeight: 'bold',
             border: 'none',
