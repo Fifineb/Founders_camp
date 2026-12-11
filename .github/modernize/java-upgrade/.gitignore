@@ -1,0 +1,27 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Backend Java / Maven
+backend/target/
+backend/src/main/resources/application.properties
+
+# Frontend React / Vite
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
