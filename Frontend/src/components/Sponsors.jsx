@@ -18,7 +18,7 @@ export default function Sponsors() {
           display: 'flex',
           justifyContent: 'center',
           alignItems: 'center',
-          gap: '60px',
+          gap: '80px',
           flexWrap: 'wrap'
         }}
       >
@@ -26,8 +26,8 @@ export default function Sponsors() {
           src="/imka.png"
           alt="Logo IMKA"
           style={{
-            width: '180px',
-            height: '120px',
+            width: '260px',
+            height: '220px',
             objectFit: 'contain'
           }}
         />
@@ -36,8 +36,8 @@ export default function Sponsors() {
           src="/tigzaa.png"
           alt="Logo Tigzaa"
           style={{
-            width: '180px',
-            height: '120px',
+            width: '260px',
+            height: '220px',
             objectFit: 'contain'
           }}
         />
