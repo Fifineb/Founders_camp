@@ -15,8 +15,8 @@ export default function Navbar() {
           src="/logof.png"
           alt="Logo Founders Camp"
           style={{
-            width: '75px',
-            height: '75px',
+            width: '130px',
+            height: '130px',
             objectFit: 'contain'
           }}
         />
