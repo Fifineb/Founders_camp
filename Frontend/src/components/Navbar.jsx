@@ -12,16 +12,12 @@ export default function Navbar() {
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
         <img
-          src="/public/LOGO COMPLET ORN PNG.png"
+          src="/logof.png"
           alt="Logo Founders Camp"
-          onError={(e) => {
-            console.error("Impossible de charger le logo :", e.target.src)
-          }}
           style={{
             width: '75px',
             height: '75px',
-            objectFit: 'contain',
-            display: 'block'
+            objectFit: 'contain'
           }}
         />
 
